@@ -1,0 +1,6 @@
+0,Gulberg
+1,DHA
+2,Johar Town
+3,Model Town
+4,Township
+5,Anarkali
